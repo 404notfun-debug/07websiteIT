@@ -1,0 +1,19 @@
+# Cloudflare Pages Configuration
+
+# Build command
+build:
+  command: npm install
+  publish: .
+
+# Environment variables
+# env:
+#   NODE_VERSION: 18
+
+# Build output directory
+# publish: .
+
+# Build process timeout (in minutes)
+# buildTimeout: 15
+
+# Always deploy from the branch below
+# branch: main
